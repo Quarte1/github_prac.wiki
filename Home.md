@@ -52,7 +52,4 @@ diva.sing()
 ```
 
 \` var diva = new hatsune_miku(); \`
-\` diva.sing() \`
-
-    var diva = new hatsune_miku();
-diva.sing()
+var diva = new hatsune_miku();
