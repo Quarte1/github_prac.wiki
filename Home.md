@@ -50,6 +50,7 @@ GitHub를 이용한 협업 연습 저장소의 위키입니다!
 var diva = new hatsune_miku();
 diva.sing()
 ```
+
 \` var diva = new hatsune_miku(); \`
 \` diva.sing() \`
 
